@@ -82,6 +82,7 @@ export function Footer() {
             <Link href="/terms" className="font-body text-xs text-white/50 hover:text-white/70 transition-colors">Terms</Link>
           </div>
         </div>
+        <p className="font-body text-xs text-white/50 text-center mt-4">A Contractors Choice Agency brand</p>
       </div>
     </footer>
   );
